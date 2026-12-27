@@ -1,5 +1,7 @@
 # Browser-Based U-Net Image Segmentation
 
+By [Tosiful Islam](https://tosiful.github.io/) — M.Sc. Data Science, FAU Erlangen-Nürnberg.
+
 A client-side web application for training and using U-Net models for binary image segmentation directly in a web browser. It is built with plain HTML, CSS, JavaScript, and TensorFlow.js. No Python environment or application server is required to run the interface and model workflow.
 
 The application provides two U-Net architectures, image-mask dataset preparation, browser-based training, image prediction, optional video-frame segmentation, metric visualization, and model import/export.
